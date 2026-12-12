@@ -1,1 +1,11 @@
-name: clawguard on: [push, workflow_dispatch] jobs: scan: runs-on: ubuntu-latest steps: - uses: actions/checkout@v4 - uses: ApatheticMioz/clawguard@v0.5.0 with: path: . strict: "false"
+name: clawguard
+on: [push, workflow_dispatch]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ApatheticMioz/clawguard@v0.5.0
+        with:
+          path: .
+          strict: "false"
